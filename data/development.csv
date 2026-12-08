@@ -1,0 +1,13 @@
+inquiry_id,split,client_name,channel,raw_message
+INQ-001,development,Aria Vance,email,"Hello, we are looking for a web development partner to build a custom B2C e-commerce website with Stripe checkout and inventory tracking. Our budget is 12000 USD and we need the launch completed by 2026-08-15."
+INQ-002,development,Liam O'Connor,contact_form,"Hi team, we need a cross-platform mobile app development agency to build a fitness tracking mobile app for iOS and Android with workout logs and Apple Health sync. We have allocated 18500 GBP for the build."
+INQ-003,development,Nadia Al-Mansoor,linkedin,"We want an AI/ML solution: specifically a RAG-based customer support chatbot trained on our internal help docs. We aim to go live in Q3 2026. Please share how you scope this."
+INQ-004,development,Bilal Ahmed,whatsapp,"Assalam-o-Alaikum, we need workflow automation to extract line items from PDF supplier invoices and push them into QuickBooks. Budget is 450000 PKR and we need it delivered within 4 weeks."
+INQ-005,development,Hannah Tremblay,email,"Our SaaS startup needs Cloud/DevOps engineering to migrate our legacy monolith to AWS with Terraform and automated backups. Budget is 9500 CAD and our target completion date is 2026-07-01."
+INQ-006,development,Marcus Bell,contact_form,"Hi, we want to modernize our business operations this year—maybe a customer portal or some automation, not really sure yet. Our budget is flexible depending on what you suggest."
+INQ-007,development,Elena Rossi,email,"Looking for UI/UX design services to redesign our B2B analytics SaaS dashboard in Figma with a full component library. Our budget is 4200 EUR and our deadline is 3 weeks from kickoff."
+INQ-008,development,Noah Patel,contact_form,"We are exploring AI/ML to build a predictive demand forecasting model for our 40 retail stores using historical sales data. Our budget is 25000 AUD."
+INQ-009,development,Sofia Lindqvist,email,"We need web development for a modern real estate listing portal with map search, agent profiles, and inquiry forms. We want to launch by 2026-09-30. Can you send a quote?"
+INQ-010,development,Tariq Mahmood,whatsapp,"Hi, we need automation to sync new HubSpot CRM leads into Google Sheets and Slack alerts. Budget is around 3000 and we need it in 2 weeks."
+INQ-011,development,Rachel Kim,email,"We require a cybersecurity engagement to perform a full web application penetration test and vulnerability report before our enterprise launch. Budget is 6000 USD and deadline is 2026-06-20."
+INQ-012,development,Omar Farooq,contact_form,"We need mobile app development for an Android delivery driver app with live GPS tracking and proof-of-delivery photos. Please let us know your pricing and how long it would take."

@@ -1,0 +1,13 @@
+inquiry_id,split,client_name,channel,raw_message
+INQ-013,evaluation,Daniel Brooks,email,"Hello, our company needs web development for a multi-tenant B2B SaaS web application with role-based access and billing. Our approved budget is 22000 USD and the deadline is 2026-10-15."
+INQ-014,evaluation,Claire Dubois,contact_form,"We are searching for mobile app development to create a HIPAA-aware telemedicine mobile app with video consultations and appointment booking. Our budget is 30000 EUR."
+INQ-015,evaluation,Zainab Raza,email,"We need an AI/ML document OCR and data extraction pipeline to parse scanned customs declarations into structured JSON. We need this delivered in 8 weeks."
+INQ-016,evaluation,Usman Tariq,whatsapp,"Hi, we want HR onboarding automation that creates Google Workspace accounts, Slack invites, and contract PDFs whenever a candidate is marked hired. Budget is 650000 PKR with a 6 weeks timeline."
+INQ-017,evaluation,Oliver Wright,email,"Looking for Cloud/DevOps support to set up GitHub Actions CI/CD pipelines and a production Kubernetes cluster on GCP. Budget is 14000 GBP and we need it done by 2026-07-30."
+INQ-018,evaluation,Priya Nair,contact_form,"Hello, we are a retail startup looking for tech help. We are not sure whether we need a mobile app or just a website yet, and we haven't finalized a budget."
+INQ-019,evaluation,Khalid Al-Harbi,linkedin,"We need UI/UX design for an interactive mobile banking UI prototype in Figma covering onboarding, transfers, and card controls. Budget is 5500 AED."
+INQ-020,evaluation,Megan Foster,email,"We are preparing for SOC 2 compliance and need a cybersecurity readiness audit covering IAM, cloud posture, and policy gaps. Our target deadline is Q4 2026."
+INQ-021,evaluation,Lucas Moreau,contact_form,"We need web development to build a hospitality booking website for our boutique hotels with room availability calendars and multi-language pages. Budget is 15000 CAD and timeline is 10 weeks."
+INQ-022,evaluation,Grace Chen,email,"Looking for an AI/ML engineering team to build a personalized product recommendation engine for our online marketplace. Budget is 18000 USD and deadline is 2026-11-01."
+INQ-023,evaluation,Faisal Siddiqui,whatsapp,"Can you build an automated WhatsApp order notification bot synced with our Shopify store using automation workflows? Let us know cost and delivery time."
+INQ-024,evaluation,Sam Carter,contact_form,"Hi team, please call me back regarding a software project."

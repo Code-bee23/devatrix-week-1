@@ -1,0 +1,25 @@
+inquiry_id,split,service,project_type,budget,currency,deadline,summary,expected_needs_human_review
+INQ-001,development,Web Development,B2C E-commerce Website,12000,USD,2026-08-15,"Client wants a custom B2C e-commerce website with Stripe checkout and inventory tracking.",False
+INQ-002,development,Mobile App Development,Fitness Tracking Mobile App,18500,GBP,,"Client wants a cross-platform iOS and Android fitness tracking mobile app with workout logs and Apple Health sync.",True
+INQ-003,development,AI/ML,RAG Customer Support Chatbot,,,Q3 2026,"Client wants a RAG-based customer support chatbot trained on internal help documentation.",True
+INQ-004,development,Automation,Invoice Processing Automation,450000,PKR,4 weeks,"Client wants workflow automation to extract line items from PDF supplier invoices into QuickBooks.",False
+INQ-005,development,Cloud/DevOps,AWS Cloud Migration,9500,CAD,2026-07-01,"Client needs Cloud/DevOps engineering to migrate a legacy monolith to AWS with Terraform and automated backups.",False
+INQ-006,development,,,,,,"Client wants to modernize business operations but is unsure of the solution and has a flexible budget.",True
+INQ-007,development,UI/UX Design,SaaS Dashboard Redesign,4200,EUR,3 weeks,"Client wants a Figma redesign of a B2B analytics SaaS dashboard with a component library.",False
+INQ-008,development,AI/ML,Predictive Demand Forecasting Model,25000,AUD,,"Client wants a predictive demand forecasting model for 40 retail stores using historical sales data.",True
+INQ-009,development,Web Development,Real Estate Listing Portal,,,2026-09-30,"Client wants a real estate listing portal with map search, agent profiles, and inquiry forms.",True
+INQ-010,development,Automation,CRM Lead Sync Workflow,3000,,2 weeks,"Client wants automation to sync HubSpot CRM leads to Google Sheets and Slack alerts.",True
+INQ-011,development,Cybersecurity,Web Application Penetration Test,6000,USD,2026-06-20,"Client needs a full web application penetration test and vulnerability report.",False
+INQ-012,development,Mobile App Development,Android Delivery Driver App,,,,"Client wants an Android delivery driver app with live GPS tracking and proof-of-delivery photos.",True
+INQ-013,evaluation,Web Development,Multi-tenant B2B SaaS Web Application,22000,USD,2026-10-15,"Client needs a multi-tenant B2B SaaS web application with role-based access and billing.",False
+INQ-014,evaluation,Mobile App Development,Telemedicine Mobile App,30000,EUR,,"Client wants a HIPAA-aware telemedicine mobile app with video consultations and appointment booking.",True
+INQ-015,evaluation,AI/ML,Document OCR and Extraction Pipeline,,,8 weeks,"Client needs an AI/ML OCR pipeline to parse scanned customs declarations into structured JSON.",True
+INQ-016,evaluation,Automation,HR Onboarding Automation,650000,PKR,6 weeks,"Client wants HR onboarding automation for Google Workspace, Slack invites, and contract PDFs.",False
+INQ-017,evaluation,Cloud/DevOps,CI/CD Pipeline and Kubernetes Setup,14000,GBP,2026-07-30,"Client needs GitHub Actions CI/CD pipelines and a production Kubernetes cluster on GCP.",False
+INQ-018,evaluation,,,,,,"Retail startup is unsure whether they need a mobile app or website and has not finalized a budget.",True
+INQ-019,evaluation,UI/UX Design,Mobile Banking UI Prototype,5500,AED,,"Client wants an interactive Figma mobile banking UI prototype covering onboarding, transfers, and card controls.",True
+INQ-020,evaluation,Cybersecurity,SOC 2 Readiness Audit,,,Q4 2026,"Client needs a SOC 2 security readiness audit covering IAM, cloud posture, and policy gaps.",True
+INQ-021,evaluation,Web Development,Hospitality Booking Website,15000,CAD,10 weeks,"Client wants a hospitality booking website with room availability calendars and multi-language pages.",False
+INQ-022,evaluation,AI/ML,Personalized Product Recommendation Engine,18000,USD,2026-11-01,"Client needs a personalized product recommendation engine for an online marketplace.",False
+INQ-023,evaluation,Automation,WhatsApp Order Notification Bot,,,,"Client wants an automated WhatsApp order notification bot synced with their Shopify store.",True
+INQ-024,evaluation,,,,,,"Client requested a callback regarding an unspecified software project.",True
